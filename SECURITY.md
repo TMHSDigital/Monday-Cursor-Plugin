@@ -14,7 +14,7 @@ The primary security concern is **accidental exposure of Monday.com API tokens**
 
 ## Reporting a Vulnerability
 
-If you discover a security issue, please report it via [GitHub Security Advisory](https://github.com/TMHSDigital/Monday-Cursor-Plugin/security/advisories/new).
+If you discover a security issue, please report it via [GitHub Security Advisory](https://github.com/TMHSDigital/Monday-Developer-Tools/security/advisories/new).
 
 **Do not** open a public issue for security vulnerabilities.
 

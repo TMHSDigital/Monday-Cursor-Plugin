@@ -7,35 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.7] - 2026-12-21
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.7) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.7) for details.
 
 ## [0.4.6] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.6) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.6) for details.
 
 ## [0.4.5] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.5) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.5) for details.
 
 ## [0.4.4] - 2026-05-24
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.4) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.4) for details.
 
 ## [0.4.3] - 2026-04-26
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.3) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.3) for details.
 
 ## [0.4.2] - 2026-04-26
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.2) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.2) for details.
 
 ## [0.4.1] - 2026-04-25
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.1) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.1) for details.
 
 ## [0.4.0] - 2026-04-25
 
-See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.4.0) for details.
+See [release notes](https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.4.0) for details.
 
 ## [Unreleased]
 
@@ -53,5 +53,5 @@ See [release notes](https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases
 - Community files (CONTRIBUTING, CODE_OF_CONDUCT, SECURITY)
 - Full README with badges, skill/rule tables, MCP tool catalog, installation guide
 
-[Unreleased]: https://github.com/TMHSDigital/Monday-Cursor-Plugin/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases/tag/v0.1.0
+[Unreleased]: https://github.com/TMHSDigital/Monday-Developer-Tools/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/TMHSDigital/Monday-Developer-Tools/releases/tag/v0.1.0

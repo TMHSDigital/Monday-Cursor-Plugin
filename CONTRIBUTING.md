@@ -12,13 +12,13 @@ Thanks for your interest in improving Monday Developer Tools. This guide covers 
 ```powershell
 New-Item -ItemType SymbolicLink `
   -Path "$env:USERPROFILE\.cursor\plugins\local\monday-cursor-plugin" `
-  -Target (Resolve-Path .\Monday-Cursor-Plugin)
+  -Target (Resolve-Path .\Monday-Developer-Tools)
 ```
 
 **macOS / Linux:**
 
 ```bash
-ln -s "$(pwd)/Monday-Cursor-Plugin" ~/.cursor/plugins/local/monday-cursor-plugin
+ln -s "$(pwd)/Monday-Developer-Tools" ~/.cursor/plugins/local/monday-cursor-plugin
 ```
 
 3. Install test dependencies:

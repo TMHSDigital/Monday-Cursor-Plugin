@@ -9,7 +9,7 @@ Monday.com workflows for Cursor IDE. 21 skills, 8 rules, leveraging the official
 ## Directory Structure
 
 ```
-Monday-Cursor-Plugin/
+Monday-Developer-Tools/
   .cursor-plugin/plugin.json       # Plugin manifest
   assets/logo.png                  # Plugin logo
   skills/*/SKILL.md                # 21 skills (kebab-case dirs)

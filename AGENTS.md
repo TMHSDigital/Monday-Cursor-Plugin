@@ -2,18 +2,18 @@
 
 # AGENTS.md
 
-Guidance for AI coding agents working on the Monday Cursor Plugin repository.
+Guidance for AI coding agents working on the Monday Developer Tools repository.
 
 ## Repository overview
 
 A Cursor IDE plugin for Monday.com integration. 21 skills and 8 rules covering boards, items, sprints, docs, dashboards, and GraphQL queries. 44 MCP tools for Monday.com API operations.
 
-**Docs site:** https://tmhsdigital.github.io/Monday-Cursor-Plugin/
+**Docs site:** https://tmhsdigital.github.io/Monday-Developer-Tools/
 
 ## Repository structure
 
 ```
-Monday-Cursor-Plugin/
+Monday-Developer-Tools/
   .cursor-plugin/plugin.json   # Plugin manifest (name, version, description)
   skills/                      # 21 skill directories, each with SKILL.md
   rules/                       # 8 rule files (.mdc)

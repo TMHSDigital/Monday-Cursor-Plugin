@@ -10,23 +10,23 @@
 
 <!-- Row 1: Identity -->
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases"><img src="https://img.shields.io/badge/version-0.4.7-6C3EC6?style=flat-square" alt="Version" /></a>
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/releases"><img src="https://img.shields.io/github/v/release/TMHSDigital/Monday-Cursor-Plugin?style=flat-square&color=6C3EC6" alt="Release" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/releases"><img src="https://img.shields.io/badge/version-0.4.7-6C3EC6?style=flat-square" alt="Version" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/releases"><img src="https://img.shields.io/github/v/release/TMHSDigital/Monday-Developer-Tools?style=flat-square&color=6C3EC6" alt="Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--NC--ND--4.0-4B286D?style=flat-square" alt="License" /></a>
-  <a href="https://tmhsdigital.github.io/Monday-Cursor-Plugin/"><img src="https://img.shields.io/badge/docs-website-6C3EC6?style=flat-square" alt="Docs" /></a>
+  <a href="https://tmhsdigital.github.io/Monday-Developer-Tools/"><img src="https://img.shields.io/badge/docs-website-6C3EC6?style=flat-square" alt="Docs" /></a>
 </p>
 
 <!-- Row 2: CI -->
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Cursor-Plugin/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Cursor-Plugin/validate.yml?label=validate&style=flat-square" alt="Validate" /></a>
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Cursor-Plugin/codeql.yml?label=codeql&style=flat-square" alt="CodeQL" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Developer-Tools/ci.yml?branch=main&style=flat-square&label=CI" alt="CI" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Developer-Tools/validate.yml?label=validate&style=flat-square" alt="Validate" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/TMHSDigital/Monday-Developer-Tools/codeql.yml?label=codeql&style=flat-square" alt="CodeQL" /></a>
 </p>
 
 <!-- Row 3: Community -->
 <p align="center">
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/stargazers"><img src="https://img.shields.io/github/stars/TMHSDigital/Monday-Cursor-Plugin?style=flat-square&color=4B286D" alt="Stars" /></a>
-  <a href="https://github.com/TMHSDigital/Monday-Cursor-Plugin/issues"><img src="https://img.shields.io/github/issues/TMHSDigital/Monday-Cursor-Plugin?style=flat-square&color=4B286D" alt="Issues" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/stargazers"><img src="https://img.shields.io/github/stars/TMHSDigital/Monday-Developer-Tools?style=flat-square&color=4B286D" alt="Stars" /></a>
+  <a href="https://github.com/TMHSDigital/Monday-Developer-Tools/issues"><img src="https://img.shields.io/github/issues/TMHSDigital/Monday-Developer-Tools?style=flat-square&color=4B286D" alt="Issues" /></a>
 </p>
 
 <!-- Row 4: Counts -->
@@ -292,13 +292,13 @@ Clone this repo, then symlink into your Cursor plugins directory:
 ```powershell
 New-Item -ItemType SymbolicLink `
   -Path "$env:USERPROFILE\.cursor\plugins\monday-developer-tools" `
-  -Target "C:\path\to\Monday-Cursor-Plugin"
+  -Target "C:\path\to\Monday-Developer-Tools"
 ```
 
 **macOS / Linux:**
 
 ```bash
-ln -s /path/to/Monday-Cursor-Plugin \
+ln -s /path/to/Monday-Developer-Tools \
   ~/.cursor/plugins/monday-developer-tools
 ```
 
@@ -391,7 +391,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding skills, rules, a
 
 If this plugin saves you time, consider [sponsoring the project](https://github.com/sponsors/TMHSDigital).
 
-Found a bug? [Open an issue](https://github.com/TMHSDigital/Monday-Cursor-Plugin/issues/new).
+Found a bug? [Open an issue](https://github.com/TMHSDigital/Monday-Developer-Tools/issues/new).
 
 ---
 

@@ -1,4 +1,4 @@
-"""Shared fixtures for Monday-Cursor-Plugin test suite."""
+"""Shared fixtures for Monday-Developer-Tools test suite."""
 
 from pathlib import Path
 

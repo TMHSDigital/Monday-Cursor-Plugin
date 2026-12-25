@@ -5,7 +5,7 @@ template: |
 
   $CHANGES
 
-  **Full Changelog**: https://github.com/TMHSDigital/Monday-Cursor-Plugin/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/TMHSDigital/Monday-Developer-Tools/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
 
 categories:
   - title: Skills & Rules

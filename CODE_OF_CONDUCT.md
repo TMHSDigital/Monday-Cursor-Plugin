@@ -30,7 +30,7 @@ Examples of unacceptable behavior:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported via [GitHub Security Advisory](https://github.com/TMHSDigital/Monday-Cursor-Plugin/security/advisories/new).
+reported via [GitHub Security Advisory](https://github.com/TMHSDigital/Monday-Developer-Tools/security/advisories/new).
 
 All complaints will be reviewed and investigated promptly and fairly.
 
